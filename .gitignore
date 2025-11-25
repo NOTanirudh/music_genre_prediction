@@ -1,0 +1,18 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+# Virtual env
+venv/
+.env
+.venv/
+# Data / uploads / large files
+uploads/
+genres_original/
+*.mp3
+*.wav
+# Model artifacts
+knn_model.joblib
+scaler.joblib
+# IDE
+.vscode/
+.DS_Store
